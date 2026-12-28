@@ -184,6 +184,38 @@
 
 ---
 
+## 🎁 GitHub Wrapped
+
+<p align="center">
+  <img width="95%" src="./assets/wrapped/github-wrapped-2020.png" alt="GitHub Wrapped 2020" />
+</p>
+
+<p align="center">
+  <img width="95%" src="./assets/wrapped/github-wrapped-2021.png" alt="GitHub Wrapped 2021" />
+</p>
+
+<p align="center">
+  <img width="95%" src="./assets/wrapped/github-wrapped-2022.png" alt="GitHub Wrapped 2022" />
+</p>
+
+<p align="center">
+  <img width="95%" src="./assets/wrapped/github-wrapped-2023.png" alt="GitHub Wrapped 2023" />
+</p>
+
+<p align="center">
+  <img width="95%" src="./assets/wrapped/github-wrapped-2024.png" alt="GitHub Wrapped 2024" />
+</p>
+
+<p align="center">
+  <img width="95%" src="./assets/wrapped/github-wrapped-2025.png" alt="GitHub Wrapped 2025" />
+</p>
+
+<p align="center">
+  <img width="95%" src="./assets/wrapped/github-wrapped-2026.png" alt="GitHub Wrapped 2026" />
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
